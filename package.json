@@ -25,7 +25,7 @@
   "dependencies": {
     "argparse": "^1.0.10",
     "esprima": "^4.0.1",
-    "js-yaml": "^3.13.1",
+    "js-yaml": "^4.1.1",
     "sprintf-js": "^1.1.2"
   }
 }
